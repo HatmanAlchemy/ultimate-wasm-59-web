@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "sets": [
+    {"name": "bc", "features": ["texture-compression-bc"], "only": ["Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.pak", "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.ucas", "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.utoc", "Ultimate_Wasm_59/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "Ultimate_Wasm_59/Content/ShaderArchive-Ultimate_Wasm_59-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "Ultimate_Wasm_59/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "Ultimate_Wasm_59/Content/ShaderTypeInfo-Ultimate_Wasm_59-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo"]},
+    {"name": "astc", "features": ["texture-compression-astc"], "folder": "ASTC", "files": ["Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.pak", "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.ucas", "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.utoc"], "mobileOnly": true, "desktopKept": ["Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin"]}
+  ]
+}

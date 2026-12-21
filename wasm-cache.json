@@ -1,0 +1,135 @@
+[
+{
+"url": "Engine/Config/StagedBuild_Ultimate_Wasm_59.ini",
+"size": 3,
+"sha1": "57218c316b6921e2cd61027a2387edc31a2d9471",
+"br": 0
+},
+{
+"url": "Engine/Content/Renderer/TessellationTable.bin",
+"size": 259568,
+"sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72",
+"br": 0
+},
+{
+"url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin",
+"size": 829250,
+"sha1": "a9a788f7565e8f0db5776ef831b8e3b64a5c2384",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Ultimate_Wasm_59/Binaries/Wasm/Ultimate_Wasm_59-Wasm-Shipping.js",
+"size": 278095,
+"sha1": "d00a4796073a43c90329dba9fda09d46cd240434",
+"br": 0
+},
+{
+"url": "Ultimate_Wasm_59/Binaries/Wasm/Ultimate_Wasm_59-Wasm-Shipping.wasm",
+"size": 146693465,
+"sha1": "fceb614794354716c77cd9c747ffb8457f3b525b",
+"br": 0,
+"code": "cd0bbd0c5abda70b00362613efed3902e752b280",
+"parts": [
+{
+"url": "Ultimate_Wasm_59/Binaries/Wasm/Ultimate_Wasm_59-Wasm-Shipping.wasm.0",
+"sha1": "e865f4832e5a0185410758d6765a029ecb71f459"
+},
+{
+"url": "Ultimate_Wasm_59/Binaries/Wasm/Ultimate_Wasm_59-Wasm-Shipping.wasm.1",
+"sha1": "8d6d712f7e26f06c723dd84fe19eec381a08894e"
+},
+{
+"url": "Ultimate_Wasm_59/Binaries/Wasm/Ultimate_Wasm_59-Wasm-Shipping.wasm.2",
+"sha1": "2bcb022a7acb782ef27a38582f552c6dd94c83b3"
+}
+]
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.pak",
+"size": 9348776,
+"sha1": "e7e09f17020d4b41ba2a1fce92bf8abb77694b39",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.ucas",
+"size": 78017136,
+"sha1": "25c15dcdb2f9e9638d1d0fa053ac7827bd64c1ee",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.utoc",
+"size": 218224,
+"sha1": "00f6d59bd29e29e4d332007e885b4526387c3f8a",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.pak",
+"size": 9351754,
+"sha1": "a2eb70410018dd1efa6060f2e392b598248b55e0",
+"br": 0,
+"set": "bc"
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.ucas",
+"size": 83345920,
+"sha1": "4b3394ede2fcc8c2a8c30f39c882dba64e4b5c15",
+"br": 0,
+"set": "bc"
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.utoc",
+"size": 220276,
+"sha1": "466bb3f4247654e06bf1205ec637a1b90fc2194f",
+"br": 0,
+"set": "bc"
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/global.ucas",
+"size": 16,
+"sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff",
+"br": 0
+},
+{
+"url": "Ultimate_Wasm_59/Content/Paks/global.utoc",
+"size": 206,
+"sha1": "feefe947075479c18ecefc4229e5e36a5e043313",
+"br": 0
+},
+{
+"url": "Ultimate_Wasm_59/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
+"size": 5513095,
+"sha1": "080c071090206e3fce592708c453238d6cc096af",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Ultimate_Wasm_59/Content/ShaderArchive-Ultimate_Wasm_59-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
+"size": 2037107,
+"sha1": "bd4d838498332a2ad26f3c3efd10d674499c1f39",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Ultimate_Wasm_59/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
+"size": 22728,
+"sha1": "c8363938cf7382d52c399af24accb3b10bfac53d",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+},
+{
+"url": "Ultimate_Wasm_59/Content/ShaderTypeInfo-Ultimate_Wasm_59-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
+"size": 7456,
+"sha1": "81152c5959942d7d0f085949cc02fd3831eb2a55",
+"br": 0,
+"set": "bc",
+"tier": "deferred"
+}
+]
