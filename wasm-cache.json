@@ -16,7 +16,6 @@
 "size": 829250,
 "sha1": "a9a788f7565e8f0db5776ef831b8e3b64a5c2384",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
@@ -48,43 +47,43 @@
 },
 {
 "url": "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.pak",
-"size": 9348776,
-"sha1": "e7e09f17020d4b41ba2a1fce92bf8abb77694b39",
+"size": 9350146,
+"sha1": "3eca5ba0feb6da48d6d7e61f0cc531ad27103a6b",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.ucas",
-"size": 78017136,
-"sha1": "25c15dcdb2f9e9638d1d0fa053ac7827bd64c1ee",
+"size": 76573744,
+"sha1": "657fa5651c3f8f2a73fae83cad08060ee2cf1066",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Ultimate_Wasm_59/Content/Paks/ASTC/Ultimate_Wasm_59-Wasm_ASTC.utoc",
-"size": 218224,
-"sha1": "00f6d59bd29e29e4d332007e885b4526387c3f8a",
+"size": 215430,
+"sha1": "bf24d93bb3188faa696c9edb6be9e2aaaca9aa0f",
 "br": 0,
 "set": "astc"
 },
 {
 "url": "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.pak",
-"size": 9351754,
-"sha1": "a2eb70410018dd1efa6060f2e392b598248b55e0",
+"size": 9350146,
+"sha1": "f3261bc685c7cf3271bd199a709fe077a432d837",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.ucas",
-"size": 83345920,
-"sha1": "4b3394ede2fcc8c2a8c30f39c882dba64e4b5c15",
+"size": 81621968,
+"sha1": "b6d75c9b5db3f3652009063c2ace9a1bfd05706c",
 "br": 0,
 "set": "bc"
 },
 {
 "url": "Ultimate_Wasm_59/Content/Paks/Ultimate_Wasm_59-Wasm.utoc",
-"size": 220276,
-"sha1": "466bb3f4247654e06bf1205ec637a1b90fc2194f",
+"size": 217410,
+"sha1": "e71c2c9477b438a2a1ed73eb58c435ca4313434f",
 "br": 0,
 "set": "bc"
 },
@@ -105,15 +104,13 @@
 "size": 5513095,
 "sha1": "080c071090206e3fce592708c453238d6cc096af",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
 "url": "Ultimate_Wasm_59/Content/ShaderArchive-Ultimate_Wasm_59-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
-"size": 2037107,
-"sha1": "bd4d838498332a2ad26f3c3efd10d674499c1f39",
+"size": 2026489,
+"sha1": "22ab435b2edf05be80bb71bf8f06e73e4de31ba0",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
@@ -121,15 +118,13 @@
 "size": 22728,
 "sha1": "c8363938cf7382d52c399af24accb3b10bfac53d",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 },
 {
 "url": "Ultimate_Wasm_59/Content/ShaderTypeInfo-Ultimate_Wasm_59-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
-"size": 7456,
-"sha1": "81152c5959942d7d0f085949cc02fd3831eb2a55",
+"size": 7408,
+"sha1": "68c1c8203111d2f10689bf2925d1c5c26fdc6704",
 "br": 0,
-"set": "bc",
 "tier": "deferred"
 }
 ]
